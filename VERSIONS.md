@@ -129,53 +129,53 @@ ansible-lint 26.10.1 using ansible-core:2.19.15 ansible-compat:26.10.0 ruamel-ya
 ## Version 2.20
 
 ```text
-ansible [core 2.20.11]
+ansible [core 2.20.12]
   config file = None
   configured module search path = ['/root/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
   ansible python module location = /usr/local/lib/python3.14/site-packages/ansible
   ansible collection location = /root/.ansible/collections:/usr/share/ansible/collections
   executable location = /usr/local/bin/ansible
-  python version = 3.14.10 (main, Oct 28 2026, 02:04:39) [GCC 14.2.0] (/usr/local/bin/python3.14)
+  python version = 3.14.10 (main, Nov 24 2026, 05:04:45) [GCC 14.2.0] (/usr/local/bin/python3.14)
   jinja version = 3.1.6
-  pyyaml version = 6.0.3 (with libyaml v0.2.5)
+  pyyaml version = 6.0.4 (with libyaml v0.2.6)
 ```
 
 ```text
-ansible-lint 26.10.1 using ansible-core:2.20.11 ansible-compat:26.10.0 ruamel-yaml:0.19.1
+ansible-lint 26.11.1 using ansible-core:2.20.12 ansible-compat:26.11.1 ruamel-yaml:0.19.1
 ```
 
 ## Version 2.21
 
 ```text
-ansible [core 2.21.6]
+ansible [core 2.21.7]
   config file = None
   configured module search path = ['/root/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
   ansible python module location = /usr/local/lib/python3.14/site-packages/ansible
   ansible collection location = /root/.ansible/collections:/usr/share/ansible/collections
   executable location = /usr/local/bin/ansible
-  python version = 3.14.10 (main, Oct 28 2026, 02:04:39) [GCC 14.2.0] (/usr/local/bin/python3.14)
+  python version = 3.14.10 (main, Nov 24 2026, 05:04:45) [GCC 14.2.0] (/usr/local/bin/python3.14)
   jinja version = 3.1.6
-  pyyaml version = 6.0.3 (with libyaml v0.2.5)
+  pyyaml version = 6.0.4 (with libyaml v0.2.6)
 ```
 
 ```text
-ansible-lint 26.10.1 using ansible-core:2.21.6 ansible-compat:26.10.0 ruamel-yaml:0.19.1
+ansible-lint 26.11.1 using ansible-core:2.21.7 ansible-compat:26.11.1 ruamel-yaml:0.19.1
 ```
 
 ## Version 2.22
 
 ```text
-ansible [core 2.22.0]
+ansible [core 2.22.1]
   config file = None
   configured module search path = ['/root/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
   ansible python module location = /usr/local/lib/python3.14/site-packages/ansible
   ansible collection location = /root/.ansible/collections:/usr/share/ansible/collections
   executable location = /usr/local/bin/ansible
-  python version = 3.14.10 (main, Oct 28 2026, 02:04:39) [GCC 14.2.0] (/usr/local/bin/python3.14)
+  python version = 3.14.10 (main, Nov 24 2026, 05:04:45) [GCC 14.2.0] (/usr/local/bin/python3.14)
   jinja version = 3.1.6
-  pyyaml version = 6.0.3 (with libyaml v0.2.5)
+  pyyaml version = 6.0.4 (with libyaml v0.2.6)
 ```
 
 ```text
-ansible-lint 26.10.1 using ansible-core:2.22.0 ansible-compat:26.10.0 ruamel-yaml:0.19.1
+ansible-lint 26.11.1 using ansible-core:2.22.1 ansible-compat:26.11.1 ruamel-yaml:0.19.1
 ```
